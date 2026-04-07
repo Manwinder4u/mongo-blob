@@ -35,5 +35,5 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 
   gem "mongoid", "~> 8.0"
-  gem "elasticsearch", "~> 8.0"
+  gem "elasticsearch", "~> 9.3"
 end
